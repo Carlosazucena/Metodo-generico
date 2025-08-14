@@ -1,0 +1,14 @@
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\bin\Debug\net8.0\metodogenerico.exe
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\bin\Debug\net8.0\metodogenerico.deps.json
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\bin\Debug\net8.0\metodogenerico.runtimeconfig.json
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\bin\Debug\net8.0\metodogenerico.dll
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\bin\Debug\net8.0\metodogenerico.pdb
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\metodogenerico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\metodogenerico.AssemblyInfoInputs.cache
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\metodogenerico.AssemblyInfo.cs
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\metodogenerico.csproj.CoreCompileInputs.cache
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\metodogenerico.dll
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\refint\metodogenerico.dll
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\metodogenerico.pdb
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\metodogenerico.genruntimeconfig.cache
+C:\Users\MINEDUCYT\source\repos\metodogenerico\metodogenerico\obj\Debug\net8.0\ref\metodogenerico.dll
